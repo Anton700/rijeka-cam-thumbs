@@ -126,8 +126,8 @@ jobs:
         if: ${{ steps.ftps_upload.outcome != 'success' && env.FTP_SERVER != '' }}
         run: |
           set -euo pipefail
-          apt-get update -y
-          apt-get install -y lftp || true
+          sudo apt-get update -y
+          sudo apt-get install -y lftp || true
           HOST="$FTP_SERVER"
           USER="$FTP_USERNAME"
           PASS="$FTP_PASSWORD"
