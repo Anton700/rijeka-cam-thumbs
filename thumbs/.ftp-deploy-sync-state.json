@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797742918763,
+    "generatedTime": 1797744709265,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
-            "size": 14702,
-            "hash": "79e721e0797768929ef3a709e16c7fa1a1162eda08ac4317cd0dd5185c24e60f"
+            "size": 15088,
+            "hash": "8ba1c8485a3c4081926e2dc0395c6684178fdb8f9ec6c46f280473021e9cddc1"
         },
         {
             "type": "file",
@@ -35,15 +35,15 @@
         },
         {
             "type": "file",
-            "name": "acvarska1.jpg",
-            "size": 46427,
-            "hash": "cc476da34d6bd4c51c206c630bce35ec7a206a3b8f3d72ff723f1d648f94d3c7"
-        },
-        {
-            "type": "file",
             "name": "abica360.jpg",
             "size": 46705,
             "hash": "8db0111b19ab0e14d4582b0b4c876c3948a8f06899ab7e41ced5e1eec6b9e664"
+        },
+        {
+            "type": "file",
+            "name": "acvarska1.jpg",
+            "size": 46427,
+            "hash": "cc476da34d6bd4c51c206c630bce35ec7a206a3b8f3d72ff723f1d648f94d3c7"
         },
         {
             "type": "file",
@@ -83,15 +83,15 @@
         },
         {
             "type": "file",
-            "name": "bacvarska1.jpg",
-            "size": 49868,
-            "hash": "e4bcb64ebda00926f6940fd2a6fc4ce595f67cf38ece40835c92d11f26041690"
-        },
-        {
-            "type": "file",
             "name": "bacvarska1.log",
             "size": 236,
             "hash": "c7b9a9130baacaa2fc0e3d68929d588ad88e1dae609941397253dd0e73f28aa1"
+        },
+        {
+            "type": "file",
+            "name": "bacvarska1.jpg",
+            "size": 49868,
+            "hash": "e4bcb64ebda00926f6940fd2a6fc4ce595f67cf38ece40835c92d11f26041690"
         },
         {
             "type": "file",
@@ -119,6 +119,12 @@
         },
         {
             "type": "file",
+            "name": "henckea1.log",
+            "size": 234,
+            "hash": "13c60dbfe59303db78326cdd6de553220f88afe2cbe87182fe73113263a59918"
+        },
+        {
+            "type": "file",
             "name": "index.html",
             "size": 14393,
             "hash": "ee8ce394482a6ed8976deeeb2614359ef00eb74a43c02e33dfd2a949395d7b54"
@@ -128,12 +134,6 @@
             "name": "jadranski1.jpg",
             "size": 35377,
             "hash": "1d2bf13124f99453f857532859de982feefd0e35a7a0e2478779f698948d133c"
-        },
-        {
-            "type": "file",
-            "name": "henckea1.log",
-            "size": 234,
-            "hash": "13c60dbfe59303db78326cdd6de553220f88afe2cbe87182fe73113263a59918"
         },
         {
             "type": "file",
@@ -192,50 +192,44 @@
         {
             "type": "file",
             "name": "k10x.jpg",
-            "size": 63240,
-            "hash": "250a1a23862c4df4a9f90be47bb81c8e5b58362662a1a983d289cd80be62941e"
+            "size": 61659,
+            "hash": "ef0f290a7b60aef4102046764cc87ecd73d35bb5abf718e0a20570f5ed4428e2"
         },
         {
             "type": "file",
             "name": "k15x.jpg",
-            "size": 27622,
-            "hash": "cda331125635f3f443916f78ff8f5857e7754e8b5422a6209782a86840030e75"
+            "size": 28861,
+            "hash": "c357b9fd9c297caf0ad2f773af67f2c9dfdaa98e3a6f27cc8c3d088705d7d829"
         },
         {
             "type": "file",
             "name": "k16x.jpg",
-            "size": 29882,
-            "hash": "14236dddcdf0b728cf3baf8d29b8abc7fd79b42a9488618884f9f63e28be6cb1"
+            "size": 26787,
+            "hash": "d7ec9b58bfd973e631fb68d2881d0a08ffb35a9646f782f6c2974620375ccee7"
         },
         {
             "type": "file",
             "name": "k17x.jpg",
-            "size": 38394,
-            "hash": "30a7a3354a7fd3b37dfff860070c771336ff972c2cf61093ae4e11489a9a19dc"
-        },
-        {
-            "type": "file",
-            "name": "k17x.log",
-            "size": 208,
-            "hash": "f95525cbf567d360373cb326b572864ce65a92a5044ee1a4f4bb17d8c3c5b9dd"
+            "size": 48149,
+            "hash": "3fb01a995f76ea5fb9cbdbee84576e860f6e2ddd1d9606cc048249e8431bb383"
         },
         {
             "type": "file",
             "name": "k18x.jpg",
-            "size": 38212,
-            "hash": "1b6daeb57a45544a94cef76914d3bda2a25431a5cd793af7a7fac1acfd648a1d"
-        },
-        {
-            "type": "file",
-            "name": "k18x.log",
-            "size": 208,
-            "hash": "c50c620ceefc6c55f6dba8f37ad60763018857e9c3d79abe2bb8f624ecc2a7bc"
+            "size": 37703,
+            "hash": "5bc02cfdceefad5c3abb44c9959f2ca4b07e3e8c575c1f45d9f125b226367db1"
         },
         {
             "type": "file",
             "name": "k20x.jpg",
-            "size": 46995,
-            "hash": "a6e6c1900da3b5ff955b9561a64d6873d5e15589e904eff35a7c1e7d1e4aabe2"
+            "size": 50697,
+            "hash": "5b8d0d3ee806c048fa8459e2fa13588adefb678e196ba5b66834abf09bfebcbb"
+        },
+        {
+            "type": "file",
+            "name": "lovrancentar.jpg",
+            "size": 40559,
+            "hash": "e0377570157bef46ebebcec28cb8f6be5a977d5e1b1f7a2406e8baa4fc916e74"
         },
         {
             "type": "file",
@@ -245,21 +239,15 @@
         },
         {
             "type": "file",
-            "name": "lovrancentar.jpg",
-            "size": 41229,
-            "hash": "1625beba763920269aeacc50ef5c03f51f278bb2c35b7a6b52b6bee517f29057"
+            "name": "opatija1.log",
+            "size": 235,
+            "hash": "497f38655538f1c03a05e99e53eccc44bde33fe6379ffbb5381acb86ffbc6b80"
         },
         {
             "type": "file",
             "name": "opatija2.jpg",
             "size": 21048,
             "hash": "462701677a02482641ec22e53b805ff1164d04beb9610a908f70886f90036d3d"
-        },
-        {
-            "type": "file",
-            "name": "opatija1.log",
-            "size": 235,
-            "hash": "497f38655538f1c03a05e99e53eccc44bde33fe6379ffbb5381acb86ffbc6b80"
         },
         {
             "type": "file",
@@ -335,6 +323,12 @@
         },
         {
             "type": "file",
+            "name": "orehovica4.log",
+            "size": 236,
+            "hash": "5b11d7923e852e2f1079265d3ce9bfe7bdf42c1f1b711421c51fa281f47810ec"
+        },
+        {
+            "type": "file",
             "name": "patija1.jpg",
             "size": 20428,
             "hash": "79f3a7056cfa230b6ad468dee708cb6895f8fc2eb48de3482ad4ad2fe0b37351"
@@ -350,12 +344,6 @@
             "name": "patija3.jpg",
             "size": 21097,
             "hash": "5ad075138bc98b1b9d749ba58c46ca241eb32cac701b2deec18ce8fe9f3b7cd6"
-        },
-        {
-            "type": "file",
-            "name": "orehovica4.log",
-            "size": 236,
-            "hash": "5b11d7923e852e2f1079265d3ce9bfe7bdf42c1f1b711421c51fa281f47810ec"
         },
         {
             "type": "file",
@@ -389,15 +377,9 @@
         },
         {
             "type": "file",
-            "name": "slatinapalace.jpg",
-            "size": 42088,
-            "hash": "816fe7701742563651b439113d40bf75c8dda67b6c6c12feb9d06a4887ecf5d9"
-        },
-        {
-            "type": "file",
             "name": "trznicaop.jpg",
-            "size": 46789,
-            "hash": "85f09310e09c5437362bdfa9573c62db100210bbdf78e176879827665d7ef181"
+            "size": 43719,
+            "hash": "ca41cc7eba1fceec7c2c0b4bf1448bcb6fe5ba9ade236071dd8c43ae1957d44b"
         },
         {
             "type": "file",
@@ -422,6 +404,12 @@
             "name": "zabica1.log",
             "size": 233,
             "hash": "10f40109bf76b867c5bffe8369b37588cd3a3f2a56148bb610c2e26109004caf"
+        },
+        {
+            "type": "file",
+            "name": "slatinapalace.jpg",
+            "size": 41936,
+            "hash": "a615391b4aef94333cb0c7124c1ce6467be04852101c7aa9dac3a39ad2c2057f"
         },
         {
             "type": "file",
