@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1797912124334,
+    "generatedTime": 1797913934112,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 14702,
-            "hash": "4dc0f5995b7d6aeff6061c0c7518edaf4abe9e3c0fba5140892aa7e48dcdcf93"
+            "hash": "0175e33df1d57ccbbebf78609008ea08655223960e3a05e247812abcb7cb5252"
         },
         {
             "type": "file",
@@ -192,50 +192,50 @@
         {
             "type": "file",
             "name": "k10x.jpg",
-            "size": 51631,
-            "hash": "2f20364ba89990eb805c4ca2f42ea5e6173c19342cb65f23478d594f41027e08"
+            "size": 51095,
+            "hash": "903296e7cac7f0b56ca232304a7fb2abcbd81d31d23a3d77a806113ac3911e3d"
         },
         {
             "type": "file",
             "name": "k15x.jpg",
-            "size": 17022,
-            "hash": "6fbb837f589da2c1ef6fdb8cdb2a5e941f0f713c5b9e4ac24c1efc3ae1fc88f3"
+            "size": 16669,
+            "hash": "cf88fdf29cf1e62864b64164d77297650903ff30a1637957ce7ffba65a12e75d"
         },
         {
             "type": "file",
             "name": "k16x.jpg",
-            "size": 25691,
-            "hash": "0418b6cdf459f1e2e0122e820a02f5aec862d4f2938f06daf54ef679c3ab9f1a"
+            "size": 26545,
+            "hash": "b51c441d07986449a4903d6aaf89857bb58081310e39e01562ca1d2fd5eb0f86"
         },
         {
             "type": "file",
             "name": "k17x.jpg",
-            "size": 31254,
-            "hash": "1b2af3fb5137fa3f85a4f7a5335cb9ff6f82e0fe93974c7cff532ed0b4298ccf"
+            "size": 43233,
+            "hash": "0f0ef5c4effbe71170430ae8741041d455a46e90a305ed2db29b04a536039bfb"
         },
         {
             "type": "file",
             "name": "k18x.jpg",
-            "size": 37578,
-            "hash": "b68c59cd9e5f41c5880f385935bbd124fb537194735aa11be200590468a5e26d"
+            "size": 34447,
+            "hash": "0861f7ef8371ea23de8ff7a4c69d702b35b64052df8c96fd6df1108c0948ee07"
         },
         {
             "type": "file",
             "name": "k20x.jpg",
-            "size": 43073,
-            "hash": "990d50f45ef813f89a9f6b330546cfe2560319c6bca43428fe85e64f40a470d7"
+            "size": 42016,
+            "hash": "d212f540b1726f8dea0fef829da6d0f4aae99015902bab7fb84829e44a0c470e"
+        },
+        {
+            "type": "file",
+            "name": "lovrancentar.jpg",
+            "size": 39043,
+            "hash": "d18d1909fe0388dfe4352a6ac2c61490cd53d6a4cfd75968189fb739657db5f7"
         },
         {
             "type": "file",
             "name": "opatija1.jpg",
             "size": 20531,
             "hash": "38d4f162d9677ae6122a925d4758c1468b644e29b4c1ca2b5706952ca60137fc"
-        },
-        {
-            "type": "file",
-            "name": "lovrancentar.jpg",
-            "size": 38774,
-            "hash": "d8ddc07a1d95563ee4649646c646cc0d62e7d0f23ebd69f1d04fc78f54e6b833"
         },
         {
             "type": "file",
@@ -287,21 +287,15 @@
         },
         {
             "type": "file",
-            "name": "orehovica1.log",
-            "size": 236,
-            "hash": "8557643010d88d4da2b2aa29b46446f2247a2fbe6acd2ddfa990e938c07e4b61"
-        },
-        {
-            "type": "file",
             "name": "orehovica2.jpg",
             "size": 27559,
             "hash": "aac22549caaf3e08386531e4906165b05b998a91afa0616b97b00373e89929d5"
         },
         {
             "type": "file",
-            "name": "orehovica2.log",
+            "name": "orehovica1.log",
             "size": 236,
-            "hash": "97b8f4014a4508d5973cc1e446168ca8971dd5401a85c99553c530dc0b2ada00"
+            "hash": "8557643010d88d4da2b2aa29b46446f2247a2fbe6acd2ddfa990e938c07e4b61"
         },
         {
             "type": "file",
@@ -314,6 +308,12 @@
             "name": "orehovica3.log",
             "size": 236,
             "hash": "1d90fbbf2ee4839ac407ed079eb6e29dcda0f148de3ab922d5a89efb1871d336"
+        },
+        {
+            "type": "file",
+            "name": "orehovica2.log",
+            "size": 236,
+            "hash": "97b8f4014a4508d5973cc1e446168ca8971dd5401a85c99553c530dc0b2ada00"
         },
         {
             "type": "file",
@@ -347,12 +347,6 @@
         },
         {
             "type": "file",
-            "name": "patija4.jpg",
-            "size": 26180,
-            "hash": "a33b8304403465f06c695221c59c803440c52c0f3f24365f2d60ff31d94ef1a4"
-        },
-        {
-            "type": "file",
             "name": "rehovica1.jpg",
             "size": 44980,
             "hash": "8c0012cda47cb1c0d5774a3aa056feef55474764d530bca3db5fdb23a09a0eef"
@@ -371,6 +365,12 @@
         },
         {
             "type": "file",
+            "name": "patija4.jpg",
+            "size": 26180,
+            "hash": "a33b8304403465f06c695221c59c803440c52c0f3f24365f2d60ff31d94ef1a4"
+        },
+        {
+            "type": "file",
             "name": "rehovica4.jpg",
             "size": 33958,
             "hash": "c8c6119d08e70f96b1829d0208e33f3cda2b5fcf68e19d715e300932b23a8743"
@@ -378,14 +378,14 @@
         {
             "type": "file",
             "name": "slatinapalace.jpg",
-            "size": 41749,
-            "hash": "35c2d31494b3f75e9932d66a21fca16b9be4673842e7176512a3b541018bb2f8"
+            "size": 41934,
+            "hash": "348bb67165ae68ceea8f509feb85df61ab0eb33e0e7d74c7128236f789b9544e"
         },
         {
             "type": "file",
             "name": "trznicaop.jpg",
-            "size": 43820,
-            "hash": "f54d4e46b1e12e1725ab20cb2aa2648e9c0e9605e8540ce42df0599042918964"
+            "size": 45000,
+            "hash": "67d2bdf82823497a1d3e74b91dd4c3e1eb481fd112b014724f85969771578105"
         },
         {
             "type": "file",
